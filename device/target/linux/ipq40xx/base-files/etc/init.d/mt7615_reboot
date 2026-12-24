@@ -1,0 +1,14 @@
+#!/bin/sh /etc/rc.common
+
+START=99
+STOP=60
+
+stop() {
+	. /lib/functions.sh
+
+	case $(board_name) in
+		hiwifi,c526a)
+			rmmod mt7615e 2>/dev/null || true
+			;;
+	esac
+}
