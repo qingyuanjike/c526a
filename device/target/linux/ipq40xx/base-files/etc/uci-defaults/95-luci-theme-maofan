@@ -1,6 +1,0 @@
-#!/bin/sh
-
-uci -q set luci.main.mediaurlbase=/luci-static/maofan
-uci -q commit luci
-
-exit 0
