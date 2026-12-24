@@ -1,0 +1,6 @@
+src-git passwall_packages https://github.com/Openwrt-Passwall/openwrt-passwall-packages.git;main
+src-git passwall_luci https://github.com/Openwrt-Passwall/openwrt-passwall.git;main
+src-git istore https://github.com/linkease/istore;main
+src-git argon https://github.com/jerrykuku/luci-theme-argon.git;master
+src-git argon_config https://github.com/jerrykuku/luci-app-argon-config.git;master
+src-git maofan https://github.com/huladabang/luci-theme-maofan.git;main

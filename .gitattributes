@@ -1,0 +1,4 @@
+* text=auto eol=lf
+
+# Board calibration data must never be normalized as text.
+*.qca4019 binary
