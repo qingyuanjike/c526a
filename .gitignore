@@ -1,0 +1,22 @@
+# Local build trees and outputs
+/lede/
+/output/
+/out/
+/build.log
+*.log
+
+# Python caches
+__pycache__/
+*.py[cod]
+
+# Temporary files and editor backups
+*.tmp
+*.bak
+*.old
+*~
+
+# OS and tooling artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+/.screenshots/
